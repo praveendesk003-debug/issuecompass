@@ -6,6 +6,13 @@ Project home: [github.com/praveendesk003-debug/issuecompass](https://github.com/
 
 Founded and led by [@praveendesk003-debug](https://github.com/praveendesk003-debug).
 
+## Stack
+
+- **Python** powers the CLI and explainable scoring rules.
+- **TypeScript** powers the interactive browser dashboard.
+- **HTML and CSS** provide the accessible, responsive interface.
+- **GitHub Actions YAML** builds the project and deploys the dashboard.
+
 ## Why?
 
 A `good first issue` label can be stale, vague, or missing. IssueCompass combines explainable clues—contribution labels, useful descriptions, recent activity, and manageable discussion—then shows both the score and its reasons. The score is a sorting aid, not a promise. Read the issue and follow the project's contribution guidance.
