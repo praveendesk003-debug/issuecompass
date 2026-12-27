@@ -2,7 +2,7 @@
 
 **Find open-source issues you can actually contribute to.** IssueCompass scans public GitHub repositories, scores open issues with transparent signals, and explains why each one scored well. No opaque ranking and no account required for a first scan.
 
-Project home: [github.com/praveendesk003-debug/issuecompass](https://github.com/praveendesk003-debug/issuecompass)
+Project home: [github.com/praveendesk003-debug/issuecompass](https://github.com/praveendesk003-debug/issuecompass) · [Live app](https://praveendesk003-debug.github.io/issuecompass/)
 
 Founded and led by [@praveendesk003-debug](https://github.com/praveendesk003-debug).
 
