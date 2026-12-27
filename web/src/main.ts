@@ -6,7 +6,7 @@ const app=document.querySelector<HTMLDivElement>("#app")!;
 let issues:Issue[]=[],query="",minimum=0;
 
 app.innerHTML=`<div class="shell">
-  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">◈</span> IssueCompass</a><a class="github-link" href="https://github.com/OWNER/issuecompass">GitHub <span>↗</span></a></header>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">◈</span> IssueCompass</a><a class="github-link" href="https://github.com/praveendesk003-debug/issuecompass">GitHub <span>↗</span></a></header>
   <main><section class="hero"><div class="eyebrow"><span class="pulse"></span> OPEN SOURCE, OPEN DOORS</div>
     <h1>Your next contribution<br><em>starts here.</em></h1>
     <p class="lede">Find issues with clear context, a welcoming label, and recent maintainer activity. Every score comes with its reasons.</p>
@@ -14,8 +14,8 @@ app.innerHTML=`<div class="shell">
     <p class="local-note">Your scan stays in this browser. Nothing is uploaded.</p></section>
   <section class="workspace" aria-live="polite"><div class="section-heading"><div><div class="eyebrow muted">THE SHORTLIST</div><h2 id="result-title">Ready when you are</h2></div><span class="count" id="count">0 issues</span></div>
     <div class="toolbar"><label class="search"><span>⌕</span><input id="search" placeholder="Search repositories, titles, labels…" aria-label="Search issues" /></label><label class="score-filter">Minimum score <select id="minimum"><option value="0">Any</option><option value="40">40+</option><option value="60">60+</option><option value="80">80+</option></select></label></div>
-    <div id="cards" class="cards"><div class="empty"><div class="empty-icon">✳</div><h3>Bring your shortlist into focus</h3><p>Run <code>issuecompass scan OWNER/REPO --format json --output issues.json</code>, then load the file here.</p><a href="https://github.com/OWNER/issuecompass#quick-start">Get the CLI ↗</a></div></div>
-  </section></main><footer><span>Built for the people who make open source.</span><span>Transparent by design · <a href="https://github.com/OWNER/issuecompass">Contribute on GitHub ↗</a></span></footer></div>`;
+    <div id="cards" class="cards"><div class="empty"><div class="empty-icon">✳</div><h3>Bring your shortlist into focus</h3><p>Run <code>issuecompass scan OWNER/REPO --format json --output issues.json</code>, then load the file here.</p><a href="https://github.com/praveendesk003-debug/issuecompass#quick-start">Get the CLI ↗</a></div></div>
+  </section></main><footer><span>Built for the people who make open source.</span><span>Transparent by design · <a href="https://github.com/praveendesk003-debug/issuecompass">Contribute on GitHub ↗</a></span></footer></div>`;
 
 const esc=(value:string)=>value.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]!));
 const cards=document.querySelector<HTMLElement>("#cards")!;
