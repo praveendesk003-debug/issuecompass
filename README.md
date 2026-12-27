@@ -10,6 +10,7 @@ Founded and led by [@praveendesk003-debug](https://github.com/praveendesk003-deb
 
 - **Python** powers the CLI and explainable scoring rules.
 - **TypeScript** powers the interactive browser dashboard.
+- **Go** powers a small workflow-summary utility that makes scan results easy to share in CI.
 - **HTML and CSS** provide the accessible, responsive interface.
 - **GitHub Actions YAML** builds the project and deploys the dashboard.
 
@@ -68,6 +69,12 @@ npm install
 npm run dev
 ```
 
+The Go summary helper writes a scan to the GitHub Actions job summary (or stdout):
+
+```bash
+go run ./cmd/summary -input issues.json
+```
+
 ## Privacy and API behavior
 
 - Read-only requests to GitHub's public API, with a short timeout and descriptive User-Agent.
@@ -84,6 +91,7 @@ Docs, tests, scoring ideas, translations, and code are welcome. See [CONTRIBUTIN
 - [x] Explainable issue scoring
 - [x] Text, Markdown, and JSON CLI output
 - [x] Local JSON dashboard with search and filters
+- [x] Go helper for GitHub Actions Markdown summaries
 - [ ] GitHub Action workflow summary
 - [ ] More forge adapters behind a shared interface
 - [ ] Maintainer mode to find issues needing clearer descriptions
