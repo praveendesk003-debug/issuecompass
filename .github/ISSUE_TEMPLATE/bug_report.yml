@@ -1,0 +1,16 @@
+name: Bug report
+description: Report a reproducible IssueCompass problem.
+labels: [bug]
+body:
+  - type: textarea
+    id: expected
+    attributes: {label: What did you expect?}
+    validations: {required: true}
+  - type: textarea
+    id: actual
+    attributes: {label: What happened?}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: IssueCompass and Python versions, placeholder: "0.1.0, Python 3.12"}
+    validations: {required: true}
