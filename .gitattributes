@@ -1,0 +1,3 @@
+web/**/*.ts linguist-language=TypeScript linguist-detectable=true
+web/**/*.css linguist-language=CSS linguist-detectable=true
+web/**/*.html linguist-language=HTML linguist-detectable=true
